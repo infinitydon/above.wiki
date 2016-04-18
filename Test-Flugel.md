@@ -12,4 +12,6 @@ Script runs every minute to carry out pull and push request.
 
 Test 1
 
+Test 2
+
 
